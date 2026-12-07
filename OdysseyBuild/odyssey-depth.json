@@ -1,0 +1,2156 @@
+{
+ "format": "origami-depth",
+ "version": "1.0",
+ "describes": "urn:uuid:A394EBDF-8875-538A-88F2-A64B194E7716",
+ "generator": "Odyssey in Space make_depth_record.py",
+ "created": "2026-12-07T18:32:09Z",
+ "about": "Story-time annotation of Butler's Odyssey (1900), one entry per paragraph that is not wholly in its book's default era. 'splits' switch era at the first occurrence of the exact phrase 'at'. First draft by Claude, 2026-12-07; correct freely and rebuild.",
+ "axis": {
+  "name": "Story time",
+  "behind": "Earlier in the story",
+  "front": "Later in the story"
+ },
+ "spread": 1.0,
+ "layers": [
+  {
+   "id": "myth",
+   "label": "Myth",
+   "detail": "Timeless myth and genealogy",
+   "position": -0.75,
+   "color": "#9B8CFF"
+  },
+  {
+   "id": "youth",
+   "label": "Before Troy",
+   "detail": "Youth and the time before the war",
+   "position": -0.65,
+   "color": "#5FB3FF"
+  },
+  {
+   "id": "troy",
+   "label": "Troy",
+   "detail": "The Trojan War, about 20–10 years ago",
+   "position": -0.55,
+   "color": "#FF6B45"
+  },
+  {
+   "id": "returns",
+   "label": "Returns",
+   "detail": "The other Greeks' homecomings",
+   "position": -0.45,
+   "color": "#F2B237"
+  },
+  {
+   "id": "wanderings",
+   "label": "Wanderings",
+   "detail": "Odysseus's ten years of wandering",
+   "position": -0.33,
+   "color": "#3FD0B0"
+  },
+  {
+   "id": "recent",
+   "label": "Recent past",
+   "detail": "Ithaca in the last few years",
+   "position": -0.18,
+   "color": "#B7C4D6"
+  },
+  {
+   "id": "lie",
+   "label": "Invented past",
+   "detail": "Disguised, fictitious life-stories",
+   "position": -0.09,
+   "color": "#FF7AC8"
+  },
+  {
+   "id": "present",
+   "label": "Present",
+   "detail": "The action of the poem",
+   "position": 0.0,
+   "color": "#ECE8DF"
+  },
+  {
+   "id": "future",
+   "label": "Future",
+   "detail": "Prophecy, omen, prediction",
+   "position": 0.25,
+   "color": "#C6F26B"
+  }
+ ],
+ "default": "present",
+ "assignments": [
+  {
+   "ref": "H-F4B9DF08-5908-4AF5-816D-36774F7E5C65",
+   "address": "16",
+   "scope": "section",
+   "layer": "wanderings"
+  },
+  {
+   "ref": "H-85006EA4-FBA8-44C7-B16D-1493D0AC049C",
+   "address": "17",
+   "scope": "section",
+   "layer": "wanderings"
+  },
+  {
+   "ref": "H-9CA1F70E-EAB4-435B-B8C1-5D6C0E6859E4",
+   "address": "18",
+   "scope": "section",
+   "layer": "wanderings"
+  },
+  {
+   "ref": "H-9535651C-5084-4BDA-A9E9-6F10768EC43A",
+   "address": "19",
+   "scope": "section",
+   "layer": "wanderings"
+  },
+  {
+   "ref": "P-429448A3-0143-4F29-8841-6110FFA2AD37-2",
+   "address": "8C",
+   "layer": "wanderings",
+   "note": "Proem summarising the wanderings and the loss of the crew over the cattle of the Sun"
+  },
+  {
+   "ref": "P-429448A3-0143-4F29-8841-6110FFA2AD37-3",
+   "address": "8D",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "But as years went by, there came a time",
+     "layer": "present"
+    }
+   ],
+   "note": "Calypso's detention of Ulysses, then the gods' present decision"
+  },
+  {
+   "ref": "P-429448A3-0143-4F29-8841-6110FFA2AD37-5",
+   "address": "8F",
+   "layer": "returns",
+   "note": "Jove on Aegisthus's murder of Agamemnon and Orestes's revenge"
+  },
+  {
+   "ref": "P-429448A3-0143-4F29-8841-6110FFA2AD37-19",
+   "address": "8T",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "He was then coming from Ephyra",
+     "layer": "youth"
+    },
+    {
+     "at": "If Ulysses is the man he then was",
+     "layer": "present"
+    }
+   ],
+   "note": "Mentes recalls Ulysses seeking arrow poison at Ephyra (pre-war)"
+  },
+  {
+   "ref": "P-429448A3-0143-4F29-8841-6110FFA2AD37-33",
+   "address": "8AH",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Laertes had bought her with his own money",
+     "layer": "youth"
+    },
+    {
+     "at": "She it was who now lighted",
+     "layer": "present"
+    }
+   ],
+   "note": "Laertes buying Euryclea"
+  },
+  {
+   "ref": "AE402F61-6CB4-421B-BC6E-12BDF3E11DE5-3",
+   "address": "9D",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "His son Antiphus had gone with Ulysses to Ilius",
+     "layer": "wanderings"
+    },
+    {
+     "at": "He had three sons left",
+     "layer": "present"
+    }
+   ],
+   "note": "Antiphus eaten by the Cyclops"
+  },
+  {
+   "ref": "AE402F61-6CB4-421B-BC6E-12BDF3E11DE5-7",
+   "address": "9H",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "This three years past, and close on four",
+     "layer": "recent"
+    }
+   ],
+   "note": "Antinous describes Penelope's web trick"
+  },
+  {
+   "ref": "AE402F61-6CB4-421B-BC6E-12BDF3E11DE5-8",
+   "address": "9I",
+   "layer": "recent",
+   "splits": [
+    {
+     "at": "The suitors, therefore, make you this answer",
+     "layer": "present"
+    }
+   ],
+   "note": "End of the web story, then the suitors' present demand"
+  },
+  {
+   "ref": "AE402F61-6CB4-421B-BC6E-12BDF3E11DE5-11",
+   "address": "9L",
+   "layer": "future",
+   "splits": [
+    {
+     "at": "everything has happened to Ulysses as I foretold",
+     "layer": "troy"
+    },
+    {
+     "at": "and now all this is coming true",
+     "layer": "present"
+    }
+   ],
+   "note": "Halitherses's prophecy; recalls his prophecy when the Argives set out for Troy"
+  },
+  {
+   "ref": "B07140FE-13BE-4BC6-AF81-6B7A6BE20D92-13",
+   "address": "10N",
+   "layer": "troy",
+   "note": "Nestor on the sufferings and dead at Troy"
+  },
+  {
+   "ref": "B07140FE-13BE-4BC6-AF81-6B7A6BE20D92-14",
+   "address": "10O",
+   "layer": "returns",
+   "note": "Departure from Troy and quarrel of the sons of Atreus"
+  },
+  {
+   "ref": "B07140FE-13BE-4BC6-AF81-6B7A6BE20D92-15",
+   "address": "10P",
+   "layer": "returns",
+   "note": "Assembly of the Atreidae before sailing"
+  },
+  {
+   "ref": "B07140FE-13BE-4BC6-AF81-6B7A6BE20D92-16",
+   "address": "10Q",
+   "layer": "returns",
+   "note": "Nestor's voyage home"
+  },
+  {
+   "ref": "B07140FE-13BE-4BC6-AF81-6B7A6BE20D92-17",
+   "address": "10R",
+   "layer": "returns",
+   "splits": [
+    {
+     "at": "You too, then—for you are a tall",
+     "layer": "present"
+    }
+   ],
+   "note": "Reports of other returns and Orestes; then exhortation to Telemachus"
+  },
+  {
+   "ref": "B07140FE-13BE-4BC6-AF81-6B7A6BE20D92-23",
+   "address": "10X",
+   "layer": "returns",
+   "splits": [
+    {
+     "at": "but we were over there, fighting hard at Troy",
+     "layer": "troy"
+    }
+   ],
+   "note": "Menelaus's return; Aegisthus seducing Clytemnestra during the war"
+  },
+  {
+   "ref": "B07140FE-13BE-4BC6-AF81-6B7A6BE20D92-24",
+   "address": "10Y",
+   "layer": "troy",
+   "note": "Clytemnestra's seduction and the bard marooned, during the war"
+  },
+  {
+   "ref": "B07140FE-13BE-4BC6-AF81-6B7A6BE20D92-25",
+   "address": "10Z",
+   "layer": "returns",
+   "note": "Menelaus's voyage, Agamemnon's murder, Orestes's revenge"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-10",
+   "address": "11K",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "for it was nearly eight years before I could get home",
+     "layer": "returns"
+    },
+    {
+     "at": "I often grieve, as I sit here in my house",
+     "layer": "present"
+    }
+   ],
+   "note": "Menelaus's travels and Agamemnon's murder, then present grief"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-12",
+   "address": "11M",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Polybus lived in Egyptian Thebes",
+     "layer": "returns"
+    },
+    {
+     "at": "Phylo now placed this by her side",
+     "layer": "present"
+    }
+   ],
+   "note": "Gifts received in Egypt during Menelaus's return"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-21",
+   "address": "11V",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "This drug, of such sovereign power and virtue",
+     "layer": "returns"
+    },
+    {
+     "at": "When Helen had put this drug in the bowl",
+     "layer": "present"
+    }
+   ],
+   "note": "Origin of Helen's Egyptian drug"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-22",
+   "address": "11W",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I cannot indeed name every single one",
+     "layer": "troy"
+    }
+   ],
+   "note": "Helen's tale of Ulysses spying in Troy"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-23",
+   "address": "11X",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "What endurance too, and what courage",
+     "layer": "troy"
+    }
+   ],
+   "note": "Menelaus's tale of the wooden horse"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-30",
+   "address": "11AE",
+   "layer": "returns",
+   "note": "Menelaus becalmed at Pharos"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-31",
+   "address": "11AF",
+   "layer": "returns",
+   "note": "Idothea appears"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-32",
+   "address": "11AG",
+   "layer": "returns",
+   "note": "Menelaus's reply to Idothea"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-33",
+   "address": "11AH",
+   "layer": "returns",
+   "note": "Idothea tells of Proteus"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-34",
+   "address": "11AI",
+   "layer": "returns",
+   "note": "Menelaus asks for a stratagem"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-35",
+   "address": "11AJ",
+   "layer": "returns",
+   "note": "Idothea's instructions (within the returns story)"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-36",
+   "address": "11AK",
+   "layer": "returns",
+   "note": "Idothea's instructions continued"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-37",
+   "address": "11AL",
+   "layer": "returns",
+   "note": "Menelaus returns to his ships"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-38",
+   "address": "11AM",
+   "layer": "returns",
+   "note": "Ambush in the seal skins"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-39",
+   "address": "11AN",
+   "layer": "returns",
+   "note": "Capture of Proteus"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-40",
+   "address": "11AO",
+   "layer": "returns",
+   "note": "Menelaus questions Proteus"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-41",
+   "address": "11AP",
+   "layer": "returns",
+   "note": "Proteus's instructions to return to Egypt (fulfilled within the returns)"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-42",
+   "address": "11AQ",
+   "layer": "returns",
+   "note": "Menelaus asks about the other Achaeans"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-43",
+   "address": "11AR",
+   "layer": "returns",
+   "note": "Ajax's drowning"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-44",
+   "address": "11AS",
+   "layer": "returns",
+   "note": "Agamemnon's homecoming"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-45",
+   "address": "11AT",
+   "layer": "returns",
+   "note": "Murder of Agamemnon"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-46",
+   "address": "11AU",
+   "layer": "returns",
+   "note": "Menelaus's grief; Proteus mentions Orestes"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-47",
+   "address": "11AV",
+   "layer": "returns",
+   "note": "Menelaus asks about the third man"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-48",
+   "address": "11AW",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "As for your own end, Menelaus",
+     "layer": "future"
+    }
+   ],
+   "note": "Proteus sees Ulysses at Calypso's; prophecy of Menelaus in Elysium"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-49",
+   "address": "11AX",
+   "layer": "returns",
+   "note": "Menelaus's return to Egypt, Agamemnon's cenotaph, voyage home"
+  },
+  {
+   "ref": "P-8577F3BA-B72F-497E-BC76-229E7162392C-76",
+   "address": "11BY",
+   "layer": "future",
+   "note": "Dream vision announces Telemachus will come back"
+  },
+  {
+   "ref": "CE24D94C-C261-40FD-89C6-2635C328BA0A-5",
+   "address": "12F",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "He is to be convoyed neither by gods nor men",
+     "layer": "future"
+    },
+    {
+     "at": "This is how we have settled",
+     "layer": "present"
+    }
+   ],
+   "note": "Jove's decree foretelling the raft voyage and the Phaeacians"
+  },
+  {
+   "ref": "CE24D94C-C261-40FD-89C6-2635C328BA0A-10",
+   "address": "12K",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "He says that you have here the most ill-starred",
+     "layer": "troy"
+    },
+    {
+     "at": "On their way home they sinned against Minerva",
+     "layer": "wanderings"
+    },
+    {
+     "at": "Jove says that you are to let this man go",
+     "layer": "present"
+    }
+   ],
+   "note": "Mercury recaps the war and the loss of Ulysses's companions"
+  },
+  {
+   "ref": "CE24D94C-C261-40FD-89C6-2635C328BA0A-11",
+   "address": "12L",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "So when rosy-fingered Dawn made love to Orion",
+     "layer": "myth"
+    },
+    {
+     "at": "And now you are angry with me too",
+     "layer": "present"
+    },
+    {
+     "at": "I found the poor creature sitting all alone",
+     "layer": "wanderings"
+    },
+    {
+     "at": "still I cannot cross Jove, nor bring his counsels",
+     "layer": "present"
+    }
+   ],
+   "note": "Calypso cites Orion and Iasion, recalls finding Ulysses"
+  },
+  {
+   "ref": "CE24D94C-C261-40FD-89C6-2635C328BA0A-24",
+   "address": "12Y",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Blest and thrice blest were those Danaans",
+     "layer": "troy"
+    },
+    {
+     "at": "but now it seems that I shall come",
+     "layer": "present"
+    }
+   ],
+   "note": "Ulysses recalls the fight over Achilles's body"
+  },
+  {
+   "ref": "A2F232DF-36CC-4244-A8D0-DDDBD918E793-2",
+   "address": "13C",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "a people who used to live in the fair town of Hypereia",
+     "layer": "myth"
+    },
+    {
+     "at": "and King Alcinous, whose counsels were inspired",
+     "layer": "present"
+    }
+   ],
+   "note": "Phaeacian origins under Nausithous"
+  },
+  {
+   "ref": "A2F232DF-36CC-4244-A8D0-DDDBD918E793-14",
+   "address": "13O",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "which I saw when I was at Delos",
+     "layer": "troy"
+    },
+    {
+     "at": "I dare not clasp your knees",
+     "layer": "present"
+    }
+   ],
+   "note": "Ulysses recalls the palm at Delos on the journey to Troy"
+  },
+  {
+   "ref": "P-4B3A68AF-AE83-4137-9F78-0C8098B3DE86-7",
+   "address": "14H",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "They both descend originally from Neptune",
+     "layer": "myth"
+    }
+   ],
+   "note": "Athena's directions; then Phaeacian royal genealogy from Neptune"
+  },
+  {
+   "ref": "P-4B3A68AF-AE83-4137-9F78-0C8098B3DE86-8",
+   "address": "14I",
+   "layer": "myth",
+   "note": "Genealogy: Neptune, Nausithous, Rhexenor, Arete"
+  },
+  {
+   "ref": "P-4B3A68AF-AE83-4137-9F78-0C8098B3DE86-22",
+   "address": "14W",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Fortune, however, brought me to her hearth",
+     "layer": "wanderings"
+    }
+   ],
+   "note": "Answer to Arete; shipwreck and arrival at Calypso's island"
+  },
+  {
+   "ref": "P-4B3A68AF-AE83-4137-9F78-0C8098B3DE86-23",
+   "address": "14X",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "but at last when the eighth year came round",
+     "layer": "present"
+    }
+   ],
+   "note": "Seven years with Calypso; departure and raft voyage are the poem's own action (Book V)"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-7",
+   "address": "15H",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "the quarrel between Ulysses and Achilles",
+     "layer": "troy"
+    }
+   ],
+   "note": "Demodocus's first song: quarrel of Odysseus and Achilles at Troy"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-20",
+   "address": "15U",
+   "layer": "myth",
+   "note": "Demodocus's song of Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-21",
+   "address": "15V",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-22",
+   "address": "15W",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-23",
+   "address": "15X",
+   "layer": "myth",
+   "note": "Ares and Aphrodite: Hephaestus's speech"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-24",
+   "address": "15Y",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-25",
+   "address": "15Z",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-26",
+   "address": "15AA",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-27",
+   "address": "15AB",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-28",
+   "address": "15AC",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-29",
+   "address": "15AD",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-30",
+   "address": "15AE",
+   "layer": "myth",
+   "note": "Ares and Aphrodite"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-31",
+   "address": "15AF",
+   "layer": "myth",
+   "note": "Ares and Aphrodite: release"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-47",
+   "address": "15AV",
+   "layer": "troy",
+   "note": "Demodocus sings the wooden horse and sack of Troy"
+  },
+  {
+   "ref": "B036C507-816D-4BFF-A045-617517548472-50",
+   "address": "15AY",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Still I do remember hearing my father say",
+     "layer": "future"
+    }
+   ],
+   "note": "Alcinous asks his name; Nausithous's prophecy of Neptune wrecking a Phaeacian ship"
+  },
+  {
+   "ref": "DE237A07-2D77-431E-BB1D-94B2512AE873-2",
+   "address": "16C",
+   "layer": "present",
+   "note": "Phaeacian frame: Odysseus begins"
+  },
+  {
+   "ref": "DE237A07-2D77-431E-BB1D-94B2512AE873-3",
+   "address": "16D",
+   "layer": "present",
+   "note": "Phaeacian frame: Odysseus names himself"
+  },
+  {
+   "ref": "DE237A07-2D77-431E-BB1D-94B2512AE873-42",
+   "address": "16AQ",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "grant that Ulysses may never reach his home alive",
+     "layer": "future"
+    }
+   ],
+   "note": "Polyphemus's curse"
+  },
+  {
+   "ref": "BA03C86E-D457-403D-A472-899CC1BF65B7-24",
+   "address": "17Y",
+   "layer": "future",
+   "note": "Hermes foretells what Circe will do"
+  },
+  {
+   "ref": "BA03C86E-D457-403D-A472-899CC1BF65B7-42",
+   "address": "17AQ",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "but there is another journey which you have got to take",
+     "layer": "future"
+    }
+   ],
+   "note": "Circe's instructions: journey to Hades"
+  },
+  {
+   "ref": "BA03C86E-D457-403D-A472-899CC1BF65B7-44",
+   "address": "17AS",
+   "layer": "future",
+   "note": "Circe's instructions: route to Hades"
+  },
+  {
+   "ref": "BA03C86E-D457-403D-A472-899CC1BF65B7-45",
+   "address": "17AT",
+   "layer": "future",
+   "note": "Circe's instructions: rites"
+  },
+  {
+   "ref": "BA03C86E-D457-403D-A472-899CC1BF65B7-46",
+   "address": "17AU",
+   "layer": "future",
+   "note": "Circe's instructions: Teiresias will come"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-9",
+   "address": "18J",
+   "layer": "future",
+   "note": "Teiresias's prophecy"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-10",
+   "address": "18K",
+   "layer": "future",
+   "note": "Teiresias's prophecy: suitors, oar, death from the sea"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-15",
+   "address": "18P",
+   "layer": "recent",
+   "note": "Anticlea's news of Ithaca and her death"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-19",
+   "address": "18T",
+   "layer": "myth",
+   "note": "Catalogue of heroines: Tyro"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-20",
+   "address": "18U",
+   "layer": "myth",
+   "note": "Tyro's children"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-21",
+   "address": "18V",
+   "layer": "myth",
+   "note": "Antiope"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-22",
+   "address": "18W",
+   "layer": "myth",
+   "note": "Alcmena, Megara"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-23",
+   "address": "18X",
+   "layer": "myth",
+   "note": "Epicaste and Oedipus"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-24",
+   "address": "18Y",
+   "layer": "myth",
+   "note": "Chloris, Pero, Melampus"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-25",
+   "address": "18Z",
+   "layer": "myth",
+   "note": "Leda, Castor and Pollux"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-26",
+   "address": "18AA",
+   "layer": "myth",
+   "note": "Iphimedeia, Otus and Ephialtes"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-27",
+   "address": "18AB",
+   "layer": "myth",
+   "note": "Phaedra, Procris, Ariadne"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-28",
+   "address": "18AC",
+   "layer": "myth",
+   "splits": [
+    {
+     "at": "But it would take me all night",
+     "layer": "present"
+    }
+   ],
+   "note": "End of catalogue; Odysseus breaks off the tale (intermezzo)"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-29",
+   "address": "18AD",
+   "layer": "present",
+   "note": "Intermezzo"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-30",
+   "address": "18AE",
+   "layer": "present",
+   "note": "Intermezzo: Arete"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-31",
+   "address": "18AF",
+   "layer": "present",
+   "note": "Intermezzo: Echeneus"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-32",
+   "address": "18AG",
+   "layer": "present",
+   "note": "Intermezzo: Alcinous"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-33",
+   "address": "18AH",
+   "layer": "present",
+   "note": "Intermezzo: Odysseus"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-34",
+   "address": "18AI",
+   "layer": "present",
+   "note": "Intermezzo: Alcinous asks about the heroes"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-35",
+   "address": "18AJ",
+   "layer": "present",
+   "note": "Intermezzo: Odysseus resumes"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-37",
+   "address": "18AL",
+   "layer": "returns",
+   "note": "Agamemnon's account of his murder"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-39",
+   "address": "18AN",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "We left her a young bride with an infant",
+     "layer": "troy"
+    },
+    {
+     "at": "This child no doubt is now grown up",
+     "layer": "wanderings"
+    }
+   ],
+   "note": "Agamemnon's advice; brief recollection of departure for Troy"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-44",
+   "address": "18AS",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "for I took him in my own ship from Scyros",
+     "layer": "troy"
+    }
+   ],
+   "note": "Neoptolemus at Troy and in the horse"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-46",
+   "address": "18AU",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "still angry with me for having won the cause",
+     "layer": "troy"
+    }
+   ],
+   "note": "Ajax and the judgement of Achilles's arms"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-49",
+   "address": "18AX",
+   "layer": "myth",
+   "note": "Minos judging the dead (timeless myth figures)"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-50",
+   "address": "18AY",
+   "layer": "myth",
+   "note": "Orion in Hades"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-51",
+   "address": "18AZ",
+   "layer": "myth",
+   "note": "Tityus"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-52",
+   "address": "18BA",
+   "layer": "myth",
+   "note": "Tantalus"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-53",
+   "address": "18BB",
+   "layer": "myth",
+   "note": "Sisyphus"
+  },
+  {
+   "ref": "P-3BAA80C6-13AA-4444-9D21-8F7FCF1C6F7F-54",
+   "address": "18BC",
+   "layer": "myth",
+   "note": "Heracles's phantom and his labours"
+  },
+  {
+   "ref": "P-50F15F92-8B23-4B78-8C94-5AAC4D058C7B-6",
+   "address": "19G",
+   "layer": "future",
+   "note": "Circe's instructions: Sirens"
+  },
+  {
+   "ref": "P-50F15F92-8B23-4B78-8C94-5AAC4D058C7B-7",
+   "address": "19H",
+   "layer": "future",
+   "splits": [
+    {
+     "at": "The only vessel that ever sailed and got through",
+     "layer": "myth"
+    }
+   ],
+   "note": "Circe's instructions: Wandering Rocks; the Argo"
+  },
+  {
+   "ref": "P-50F15F92-8B23-4B78-8C94-5AAC4D058C7B-8",
+   "address": "19I",
+   "layer": "future",
+   "note": "Circe's instructions: Scylla"
+  },
+  {
+   "ref": "P-50F15F92-8B23-4B78-8C94-5AAC4D058C7B-9",
+   "address": "19J",
+   "layer": "future",
+   "note": "Circe's instructions: Charybdis"
+  },
+  {
+   "ref": "P-50F15F92-8B23-4B78-8C94-5AAC4D058C7B-11",
+   "address": "19L",
+   "layer": "future",
+   "note": "Circe's instructions: how to pass Scylla"
+  },
+  {
+   "ref": "P-50F15F92-8B23-4B78-8C94-5AAC4D058C7B-12",
+   "address": "19M",
+   "layer": "future",
+   "note": "Circe's instructions: Thrinacia and the cattle"
+  },
+  {
+   "ref": "P-50F15F92-8B23-4B78-8C94-5AAC4D058C7B-33",
+   "address": "19AH",
+   "layer": "future",
+   "note": "Zeus announces he will destroy the ship"
+  },
+  {
+   "ref": "P-50F15F92-8B23-4B78-8C94-5AAC4D058C7B-40",
+   "address": "19AO",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "but I need say no more about this",
+     "layer": "present"
+    }
+   ],
+   "note": "Arrival at Ogygia; Odysseus ends his tale to the Phaeacians"
+  },
+  {
+   "ref": "F1B23A21-A2EC-43C1-822F-5CEC6863D01C-26",
+   "address": "20AA",
+   "layer": "lie",
+   "note": "Cretan tale to disguised Minerva (killing Orsilochus, Phoenician ship)"
+  },
+  {
+   "ref": "F1B23A21-A2EC-43C1-822F-5CEC6863D01C-28",
+   "address": "20AC",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "you were very kind to me as long as",
+     "layer": "troy"
+    },
+    {
+     "at": "from the day on which we went on board ship",
+     "layer": "wanderings"
+    },
+    {
+     "at": "And now, I beseech you in your father’s name",
+     "layer": "present"
+    }
+   ],
+   "note": "Ulysses recalls Minerva's help at Troy and his abandonment during the wanderings"
+  },
+  {
+   "ref": "F1B23A21-A2EC-43C1-822F-5CEC6863D01C-33",
+   "address": "20AH",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "who have been lording it in your house these three years",
+     "layer": "recent"
+    }
+   ],
+   "note": "Suitors' three years of courting"
+  },
+  {
+   "ref": "F1B23A21-A2EC-43C1-822F-5CEC6863D01C-34",
+   "address": "20AI",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "as on the day when we loosed Troy’s fair diadem",
+     "layer": "troy"
+    },
+    {
+     "at": "Help me now as you did then",
+     "layer": "present"
+    }
+   ],
+   "note": "Recalls sack of Troy"
+  },
+  {
+   "ref": "F1B23A21-A2EC-43C1-822F-5CEC6863D01C-35",
+   "address": "20AJ",
+   "layer": "future",
+   "splits": [
+    {
+     "at": "I will begin by disguising you",
+     "layer": "present"
+    }
+   ],
+   "note": "Minerva foretells suitors' blood on the pavement, then plans"
+  },
+  {
+   "ref": "F1B23A21-A2EC-43C1-822F-5CEC6863D01C-37",
+   "address": "20AL",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I do not much think they will succeed",
+     "layer": "future"
+    }
+   ],
+   "note": "Minerva predicts suitors will find a grave"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-2",
+   "address": "21C",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "he had built them during his master’s absence",
+     "layer": "recent"
+    },
+    {
+     "at": "There were fifty pigs wallowing in each stye",
+     "layer": "present"
+    }
+   ],
+   "note": "Eumaeus built the yards during Ulysses' absence"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-5",
+   "address": "21F",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "It was this matter that took my master to Ilius",
+     "layer": "troy"
+    }
+   ],
+   "note": "Ulysses went to Troy for Helen"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-10",
+   "address": "21K",
+   "layer": "future",
+   "note": "Disguised Ulysses swears Ulysses will return this very year"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-11",
+   "address": "21L",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I am terribly unhappy too about this same boy of his",
+     "layer": "recent"
+    },
+    {
+     "at": "But let us say no more about him",
+     "layer": "present"
+    }
+   ],
+   "note": "Telemachus grew up and went to Pylos; suitors' ambush"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-13",
+   "address": "21N",
+   "layer": "lie",
+   "note": "Cretan tale: birth and youth as son of Castor"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-14",
+   "address": "21O",
+   "layer": "lie",
+   "note": "Cretan tale: Troy and Egyptian raid"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-15",
+   "address": "21P",
+   "layer": "lie",
+   "note": "Cretan tale: defeat in Egypt"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-16",
+   "address": "21Q",
+   "layer": "lie",
+   "note": "Cretan tale: seven years in Egypt, Phoenician"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-17",
+   "address": "21R",
+   "layer": "lie",
+   "note": "Cretan tale: shipwreck, Thesprotia"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-18",
+   "address": "21S",
+   "layer": "lie",
+   "note": "Cretan tale: news of Ulysses from Pheidon"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-19",
+   "address": "21T",
+   "layer": "lie",
+   "note": "Cretan tale: Thesprotian crew, escape in Ithaca"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-21",
+   "address": "21V",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "since the time when I was taken in by an Aetolian",
+     "layer": "recent"
+    },
+    {
+     "at": "And now you, you unfortunate old man",
+     "layer": "present"
+    }
+   ],
+   "note": "Eumaeus deceived by an Aetolian visitor"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-28",
+   "address": "21AC",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Would that I were still young and strong as when we got up an ambuscade",
+     "layer": "lie"
+    }
+   ],
+   "note": "Invented Troy ambush story to get a cloak"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-29",
+   "address": "21AD",
+   "layer": "lie",
+   "note": "Invented Troy ambush story"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-30",
+   "address": "21AE",
+   "layer": "lie",
+   "note": "Invented Troy ambush story"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-31",
+   "address": "21AF",
+   "layer": "lie",
+   "note": "Invented Troy ambush story"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-32",
+   "address": "21AG",
+   "layer": "lie",
+   "note": "Invented Troy ambush story"
+  },
+  {
+   "ref": "P-1416BBCB-E9DA-49B7-8A2F-9662B52348E8-33",
+   "address": "21AH",
+   "layer": "lie",
+   "splits": [
+    {
+     "at": "Would that I were still young and strong as I was in those days",
+     "layer": "present"
+    }
+   ],
+   "note": "End of ambush story, return to present plea"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-3",
+   "address": "22D",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I do not much think they will succeed;",
+     "layer": "future"
+    },
+    {
+     "at": "Sail night and day",
+     "layer": "present"
+    }
+   ],
+   "note": "Minerva predicts suitors' graves"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-9",
+   "address": "22J",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Phaedimus king of the Sidonians made me a present",
+     "layer": "returns"
+    },
+    {
+     "at": "I should like to give it to you",
+     "layer": "present"
+    }
+   ],
+   "note": "Bowl received on Menelaus's return voyage"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-15",
+   "address": "22P",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I will read this matter as heaven",
+     "layer": "future"
+    }
+   ],
+   "note": "Helen reads the eagle omen"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-21",
+   "address": "22V",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "He was descended from Melampus",
+     "layer": "myth"
+    }
+   ],
+   "note": "Theoclymenus's genealogy (Melampus)"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-32",
+   "address": "22AG",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "She came to an unhappy end through sorrow",
+     "layer": "recent"
+    },
+    {
+     "at": "for she brought me up along with her daughter Ctimene",
+     "layer": "youth"
+    },
+    {
+     "at": "This is all over now.",
+     "layer": "present"
+    }
+   ],
+   "note": "Anticlea's death; Eumaeus raised with Ctimene"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-35",
+   "address": "22AJ",
+   "layer": "youth",
+   "note": "Eumaeus's childhood: Syra and his father"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-36",
+   "address": "22AK",
+   "layer": "youth",
+   "note": "Eumaeus's kidnapping: Phoenician woman"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-37",
+   "address": "22AL",
+   "layer": "youth",
+   "note": "Eumaeus's kidnapping"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-38",
+   "address": "22AM",
+   "layer": "youth",
+   "note": "Eumaeus's kidnapping"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-39",
+   "address": "22AN",
+   "layer": "youth",
+   "note": "Eumaeus's kidnapping"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-40",
+   "address": "22AO",
+   "layer": "youth",
+   "note": "Eumaeus's kidnapping and sale to Laertes"
+  },
+  {
+   "ref": "P-639B5201-A8EE-41F5-A72B-C2ECC404A431-45",
+   "address": "22AT",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "it means that you will remain powerful",
+     "layer": "future"
+    }
+   ],
+   "note": "Theoclymenus reads the hawk omen"
+  },
+  {
+   "ref": "E7D38F52-CE3B-44DC-845D-50F00DB22A16-14",
+   "address": "23O",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "He used to superintend the work on his farm",
+     "layer": "recent"
+    }
+   ],
+   "note": "Laertes' grief since Telemachus left"
+  },
+  {
+   "ref": "E7D38F52-CE3B-44DC-845D-50F00DB22A16-40",
+   "address": "23AO",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Do you not remember how your father fled",
+     "layer": "youth"
+    },
+    {
+     "at": "and now you devour his property",
+     "layer": "present"
+    }
+   ],
+   "note": "Ulysses once saved Antinous's father (before Troy)"
+  },
+  {
+   "ref": "A14AD2BC-44E3-4055-9DD0-EF13B053491B-12",
+   "address": "24M",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "but what the old man of the sea told me",
+     "layer": "returns"
+    },
+    {
+     "at": "This was what Menelaus told me",
+     "layer": "present"
+    }
+   ],
+   "note": "Telemachus relays Proteus's report via Menelaus"
+  },
+  {
+   "ref": "A14AD2BC-44E3-4055-9DD0-EF13B053491B-14",
+   "address": "24O",
+   "layer": "future",
+   "note": "Theoclymenus's prophecy that Ulysses is in Ithaca preparing reckoning"
+  },
+  {
+   "ref": "A14AD2BC-44E3-4055-9DD0-EF13B053491B-28",
+   "address": "24AC",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "This was Argos, whom Ulysses had bred",
+     "layer": "youth"
+    },
+    {
+     "at": "In the old days he used to be taken out",
+     "layer": "recent"
+    },
+    {
+     "at": "As soon as he saw Ulysses standing there",
+     "layer": "present"
+    }
+   ],
+   "note": "Argos bred before Troy, neglected since"
+  },
+  {
+   "ref": "A14AD2BC-44E3-4055-9DD0-EF13B053491B-43",
+   "address": "24AR",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I too was a rich man once",
+     "layer": "lie"
+    }
+   ],
+   "note": "Lying tale to Antinous (Egypt)"
+  },
+  {
+   "ref": "A14AD2BC-44E3-4055-9DD0-EF13B053491B-44",
+   "address": "24AS",
+   "layer": "lie",
+   "note": "Lying tale: Egypt and Cyprus"
+  },
+  {
+   "ref": "A14AD2BC-44E3-4055-9DD0-EF13B053491B-48",
+   "address": "24AW",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Still, if the poor have gods",
+     "layer": "future"
+    }
+   ],
+   "note": "Curse on Antinous"
+  },
+  {
+   "ref": "A14AD2BC-44E3-4055-9DD0-EF13B053491B-56",
+   "address": "24BE",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "This can only mean that all the suitors",
+     "layer": "future"
+    },
+    {
+     "at": "Furthermore I say, and lay my saying",
+     "layer": "present"
+    }
+   ],
+   "note": "Sneeze omen read by Penelope"
+  },
+  {
+   "ref": "E60AE5B7-1733-4169-A957-8426A20DD055-15",
+   "address": "25P",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I know all about it, for I was a rich man once",
+     "layer": "lie"
+    },
+    {
+     "at": "Consider the infamy of what these suitors",
+     "layer": "present"
+    },
+    {
+     "at": "of one who is certain to return some day",
+     "layer": "future"
+    }
+   ],
+   "note": "Warning to Amphinomus: false past, prediction of return"
+  },
+  {
+   "ref": "E60AE5B7-1733-4169-A957-8426A20DD055-16",
+   "address": "25Q",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "But even so he did not escape destruction",
+     "layer": "future"
+    },
+    {
+     "at": "So he took his seat again",
+     "layer": "present"
+    }
+   ],
+   "note": "Narrator foretells Amphinomus's death"
+  },
+  {
+   "ref": "E60AE5B7-1733-4169-A957-8426A20DD055-26",
+   "address": "25AA",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "My husband foresaw it all, and when he was leaving home",
+     "layer": "troy"
+    },
+    {
+     "at": "This is what he said and now it is all coming true",
+     "layer": "present"
+    }
+   ],
+   "note": "Ulysses' parting words on leaving for Troy"
+  },
+  {
+   "ref": "E60AE5B7-1733-4169-A957-8426A20DD055-32",
+   "address": "25AG",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "She was daughter to Dolius, but had been brought up",
+     "layer": "recent"
+    }
+   ],
+   "note": "Melantho's upbringing and affair"
+  },
+  {
+   "ref": "E60AE5B7-1733-4169-A957-8426A20DD055-38",
+   "address": "25AM",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "If Ulysses comes to his own again",
+     "layer": "future"
+    }
+   ],
+   "note": "Prediction/threat of Ulysses' return"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-10",
+   "address": "26K",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I too was a rich man once",
+     "layer": "lie"
+    },
+    {
+     "at": "therefore, woman, beware lest you",
+     "layer": "present"
+    }
+   ],
+   "note": "beggar's false claim of former wealth"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-15",
+   "address": "26P",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "In the first place heaven put it in my mind",
+     "layer": "recent"
+    },
+    {
+     "at": "And now I do not see how I can find",
+     "layer": "present"
+    }
+   ],
+   "note": "Penelope tells the web trick"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-16",
+   "address": "26Q",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "There is a fair and fruitful island in mid-ocean",
+     "layer": "lie"
+    }
+   ],
+   "note": "Cretan tale (Aethon) to Penelope"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-18",
+   "address": "26S",
+   "layer": "lie",
+   "note": "false account of entertaining Ulysses in Crete"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-19",
+   "address": "26T",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "It was I who gave Ulysses the clothes",
+     "layer": "troy"
+    },
+    {
+     "at": "Alas! I shall never welcome him home again.",
+     "layer": "present"
+    }
+   ],
+   "note": "Penelope recalls giving Ulysses the clothes at his departure"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-20",
+   "address": "26U",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I will hide nothing from you",
+     "layer": "lie"
+    },
+    {
+     "at": "So you may know he is safe and will be here shortly",
+     "layer": "future"
+    }
+   ],
+   "note": "false Thesprotian news, then oath that he will return"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-26",
+   "address": "26AA",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "she at once knew the scar as one that had been given him",
+     "layer": "youth"
+    }
+   ],
+   "note": "scar digression: boar hunt, Autolycus names the child"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-27",
+   "address": "26AB",
+   "layer": "youth",
+   "note": "Autolycus names Ulysses"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-28",
+   "address": "26AC",
+   "layer": "youth",
+   "note": "visit to Autolycus on Parnassus"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-29",
+   "address": "26AD",
+   "layer": "youth",
+   "note": "the boar hunt and the scar"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-35",
+   "address": "26AJ",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "As the dun nightingale, daughter of Pandareus",
+     "layer": "myth"
+    },
+    {
+     "at": "even so does my mind toss and turn",
+     "layer": "present"
+    },
+    {
+     "at": "I dreamed that a great eagle came swooping",
+     "layer": "future"
+    }
+   ],
+   "note": "nightingale simile (Pandareus), then dream of the geese"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-36",
+   "address": "26AK",
+   "layer": "future",
+   "note": "interpretation of the dream: death of the suitors"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-37",
+   "address": "26AL",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "My husband used to set up twelve axes",
+     "layer": "youth"
+    },
+    {
+     "at": "I shall make the suitors try to do the same thing",
+     "layer": "present"
+    }
+   ],
+   "note": "Ulysses' former practice with the axes"
+  },
+  {
+   "ref": "P-7AA0225C-F386-4A1F-AB3F-AE675E523933-38",
+   "address": "26AM",
+   "layer": "future",
+   "note": "prediction Ulysses will return before the bow is strung"
+  },
+  {
+   "ref": "P-08BC8447-D743-4C37-97A8-E01DA881E843-2",
+   "address": "27C",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "you had worse than this to bear on the day when the terrible Cyclops",
+     "layer": "wanderings"
+    }
+   ],
+   "note": "recalls the Cyclops"
+  },
+  {
+   "ref": "P-08BC8447-D743-4C37-97A8-E01DA881E843-7",
+   "address": "27H",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "The daughters of Pandareus lost their father and mother",
+     "layer": "myth"
+    },
+    {
+     "at": "Even so I wish that the gods who live in heaven",
+     "layer": "present"
+    }
+   ],
+   "note": "myth of the daughters of Pandareus"
+  },
+  {
+   "ref": "P-08BC8447-D743-4C37-97A8-E01DA881E843-19",
+   "address": "27T",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Ulysses shall return before you leave this place",
+     "layer": "future"
+    }
+   ],
+   "note": "oath-prediction of Ulysses' return"
+  },
+  {
+   "ref": "P-08BC8447-D743-4C37-97A8-E01DA881E843-32",
+   "address": "27AG",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "There is a shroud of darkness drawn over you",
+     "layer": "future"
+    }
+   ],
+   "note": "Theoclymenus's vision"
+  },
+  {
+   "ref": "P-08BC8447-D743-4C37-97A8-E01DA881E843-34",
+   "address": "27AI",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "for I see mischief overhanging you",
+     "layer": "future"
+    }
+   ],
+   "note": "Theoclymenus foretells doom"
+  },
+  {
+   "ref": "P-08BC8447-D743-4C37-97A8-E01DA881E843-37",
+   "address": "27AL",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "but the supper was yet to come",
+     "layer": "future"
+    }
+   ],
+   "note": "narrator foreshadows the slaughter"
+  },
+  {
+   "ref": "C8F4632C-8CC8-4C9F-94E2-D3DD8E1F05F0-2",
+   "address": "28C",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "that had been given him by a friend whom he had met in Lacedaemon",
+     "layer": "youth"
+    }
+   ],
+   "note": "how Ulysses got the bow from Iphitus"
+  },
+  {
+   "ref": "C8F4632C-8CC8-4C9F-94E2-D3DD8E1F05F0-6",
+   "address": "28G",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "whereas in fact he was to be the first",
+     "layer": "future"
+    }
+   ],
+   "note": "narrator foreshadows Antinous's death"
+  },
+  {
+   "ref": "C8F4632C-8CC8-4C9F-94E2-D3DD8E1F05F0-28",
+   "address": "28AC",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "It was wine that inflamed the Centaur Eurytion",
+     "layer": "myth"
+    },
+    {
+     "at": "In like manner I can tell you that",
+     "layer": "present"
+    }
+   ],
+   "note": "myth of the Centaur Eurytion"
+  },
+  {
+   "ref": "P-217F994C-B384-4545-AD21-6C033688C717-25",
+   "address": "29Z",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "when you fought for nine long years among the Trojans",
+     "layer": "troy"
+    },
+    {
+     "at": "How comes it that you are so lamentably",
+     "layer": "present"
+    }
+   ],
+   "note": "Minerva recalls Ulysses at Troy"
+  },
+  {
+   "ref": "A5881CB7-FA81-4345-A800-96CFD208C911-6",
+   "address": "30G",
+   "layer": "recent",
+   "splits": [
+    {
+     "at": "But the corpses are now all piled up",
+     "layer": "present"
+    }
+   ],
+   "note": "Euryclea retells the slaughter just past"
+  },
+  {
+   "ref": "A5881CB7-FA81-4345-A800-96CFD208C911-19",
+   "address": "30T",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "There was a young olive growing within the precincts",
+     "layer": "youth"
+    },
+    {
+     "at": "So you see I know all about it",
+     "layer": "present"
+    }
+   ],
+   "note": "Ulysses built the bed around the olive"
+  },
+  {
+   "ref": "A5881CB7-FA81-4345-A800-96CFD208C911-20",
+   "address": "30U",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Jove’s daughter Helen would never have yielded",
+     "layer": "troy"
+    },
+    {
+     "at": "Now, however, that you have convinced me",
+     "layer": "present"
+    }
+   ],
+   "note": "Helen digression"
+  },
+  {
+   "ref": "A5881CB7-FA81-4345-A800-96CFD208C911-22",
+   "address": "30W",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I have an unknown amount of toil still to undergo",
+     "layer": "future"
+    },
+    {
+     "at": "But now let us go to bed",
+     "layer": "present"
+    }
+   ],
+   "note": "Tiresias's prophecy of further toil"
+  },
+  {
+   "ref": "A5881CB7-FA81-4345-A800-96CFD208C911-24",
+   "address": "30Y",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "for Teiresias bade me travel far and wide",
+     "layer": "future"
+    }
+   ],
+   "note": "Ulysses retells Tiresias's prophecy"
+  },
+  {
+   "ref": "A5881CB7-FA81-4345-A800-96CFD208C911-27",
+   "address": "30AB",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "She told him how much she had had to bear",
+     "layer": "recent"
+    },
+    {
+     "at": "Ulysses in his turn told her what he had suffered",
+     "layer": "wanderings"
+    }
+   ],
+   "note": "Penelope's sufferings, then Ulysses' story"
+  },
+  {
+   "ref": "A5881CB7-FA81-4345-A800-96CFD208C911-28",
+   "address": "30AC",
+   "layer": "wanderings",
+   "splits": [
+    {
+     "at": "This was the last thing about which he told her",
+     "layer": "present"
+    }
+   ],
+   "note": "summary of the wanderings"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-5",
+   "address": "31F",
+   "layer": "troy",
+   "splits": [
+    {
+     "at": "yet the hand of death, which no mortal can escape",
+     "layer": "returns"
+    }
+   ],
+   "note": "Achilles on Agamemnon at Troy and his death on return"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-6",
+   "address": "31G",
+   "layer": "troy",
+   "note": "Achilles's death and funeral"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-7",
+   "address": "31H",
+   "layer": "troy",
+   "note": "Achilles's funeral"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-8",
+   "address": "31I",
+   "layer": "troy",
+   "splits": [
+    {
+     "at": "But as for me, what solace had I",
+     "layer": "returns"
+    }
+   ],
+   "note": "Achilles's tomb and games; Agamemnon's murder"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-10",
+   "address": "31K",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Do you not remember how I came to your house with Menelaus",
+     "layer": "troy"
+    }
+   ],
+   "note": "Agamemnon recalls recruiting Ulysses for Troy"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-11",
+   "address": "31L",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "Ulysses had been long gone, and we were courting",
+     "layer": "recent"
+    }
+   ],
+   "note": "Amphimedon tells the web trick"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-12",
+   "address": "31M",
+   "layer": "recent",
+   "splits": [
+    {
+     "at": "and our bodies are lying still uncared for",
+     "layer": "present"
+    }
+   ],
+   "note": "Amphimedon retells the return and slaughter"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-13",
+   "address": "31N",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "How far otherwise was the wickedness of the daughter of Tyndareus",
+     "layer": "returns"
+    }
+   ],
+   "note": "Clytemnestra's murder of Agamemnon"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-17",
+   "address": "31R",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "I met a man just now who said so",
+     "layer": "lie"
+    }
+   ],
+   "note": "false tale to Laertes"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-19",
+   "address": "31T",
+   "layer": "lie",
+   "note": "false identity Eperitus of Alybas"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-22",
+   "address": "31W",
+   "layer": "youth",
+   "note": "scar and the trees Laertes gave the boy"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-26",
+   "address": "31AA",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "when I ruled among the Cephallenians, and took Nericum",
+     "layer": "youth"
+    },
+    {
+     "at": "If I were still what I then was",
+     "layer": "present"
+    }
+   ],
+   "note": "Laertes recalls taking Nericum in his prime"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-33",
+   "address": "31AH",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "you would not listen to me, nor yet to Mentor",
+     "layer": "recent"
+    },
+    {
+     "at": "Now, however, let it be as I say",
+     "layer": "present"
+    }
+   ],
+   "note": "Halitherses recalls his earlier warnings"
+  },
+  {
+   "ref": "P-408F1E88-6ED5-421B-AF5D-F8E7488FDF40-34",
+   "address": "31AI",
+   "layer": "present",
+   "splits": [
+    {
+     "at": "whereas in truth he was never to return",
+     "layer": "future"
+    }
+   ],
+   "note": "narrator foreshadows Eupeithes's death"
+  }
+ ]
+}
